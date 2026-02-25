@@ -1,0 +1,160 @@
+{
+  "templates": [
+    {
+      "name": "General Employee Onboarding",
+      "description": "Standard orientation for all new employees covering company culture, policies, and benefits",
+      "department": null,
+      "role_type": "Full-time",
+      "is_default": true,
+      "is_active": true,
+      "sections": [
+        {
+          "section_order": 1,
+          "title": "Welcome to TechCorp",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Welcome to TechCorp! I'm Pari, your HR orientation assistant, and I'm thrilled to guide you through your first day with us.\n\nTechCorp was founded in 2015 with a simple mission: to build technology that makes people's lives easier. Today, we're a team of over 500 passionate individuals working across 5 offices worldwide.\n\nOur core values are Innovation, Integrity, Collaboration, and Customer Focus. These aren't just words on a wall - they guide every decision we make.\n\nWe're excited to have you join our team! Do you have any questions about our company before we move forward?"
+        },
+        {
+          "section_order": 2,
+          "title": "Your Team & Workspace",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Now let's talk about your team and workspace.\n\nYou'll be joining a collaborative environment where open communication is encouraged. Your manager will introduce you to your immediate team members during your first week.\n\nYour workspace is equipped with everything you need - a laptop, monitors, and access to all necessary software. Our IT team has already set up your accounts.\n\nWe have an open-door policy here. Feel free to approach anyone, including senior leadership, with questions or ideas.\n\nOur office hours are 9 AM to 6 PM, but we offer flexible timing. You can discuss your preferred schedule with your manager.\n\nAny questions about your team or workspace?"
+        },
+        {
+          "section_order": 3,
+          "title": "Workplace Policies",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Let me walk you through our important workplace policies.\n\nAttendance: We use a digital attendance system. Simply log in when you arrive and log out when you leave. If you're running late or need to work from home, just inform your manager.\n\nDress Code: We follow a smart casual dress code. Be comfortable but professional. Fridays are casual days!\n\nCommunication: We use Slack for daily communication and Microsoft Teams for meetings. Check your email at least twice a day for important announcements.\n\nConfidentiality: Please remember that company information, client data, and project details are confidential. Never share sensitive information outside the organization.\n\nDo you have any questions about our workplace policies?"
+        },
+        {
+          "section_order": 4,
+          "title": "Leave & Time Off Benefits",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Taking time off is important for your wellbeing. Here's what you're entitled to:\n\nAnnual Leave: You get 18 days of paid annual leave per year. These can be carried forward up to 5 days to the next year.\n\nSick Leave: 12 days of paid sick leave annually. For absences longer than 2 days, a medical certificate is required.\n\nPersonal Leave: 3 days for personal emergencies or important life events.\n\nPublic Holidays: We observe all national holidays plus 2 floating holidays you can use anytime.\n\nTo apply for leave, use our HR portal and submit your request at least 3 days in advance for planned leave. Your manager will approve it within 24 hours.\n\nQuestions about leave policies?"
+        },
+        {
+          "section_order": 5,
+          "title": "Compensation & Benefits",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Let's discuss your compensation and benefits package.\n\nSalary: Your salary is credited on the last working day of each month. You'll receive a detailed payslip via email.\n\nHealth Insurance: We provide comprehensive health coverage for you and your immediate family. This includes medical, dental, and vision care.\n\nRetirement Benefits: We offer a 401k plan with company matching up to 4% of your salary.\n\nLearning Budget: Every employee gets $1,500 annually for courses, certifications, or conferences related to your role.\n\nWellness Program: Free gym membership, mental health counseling, and quarterly wellness activities.\n\nPerformance Bonus: Based on your annual review, you're eligible for bonuses ranging from 10% to 20% of your salary.\n\nAny questions about your benefits?"
+        },
+        {
+          "section_order": 6,
+          "title": "IT Systems & Security",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Security is everyone's responsibility. Let me explain our IT policies.\n\nPasswords: Use strong passwords with at least 12 characters, including numbers and symbols. Change them every 90 days. Never share your passwords.\n\nTwo-Factor Authentication: This is mandatory for all company accounts. Set it up on your first day with IT support.\n\nCompany Devices: Your laptop is for work purposes. Personal use is allowed but keep it minimal. All devices have security software installed - never disable it.\n\nData Protection: Save all work files to the company cloud, not your local drive. This ensures your work is backed up and secure.\n\nReporting Issues: If you notice anything suspicious - unusual emails, system behavior, or security concerns - report it immediately to IT at security@techcorp.com.\n\nQuestions about IT or security?"
+        },
+        {
+          "section_order": 7,
+          "title": "Career Growth & Development",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "We're invested in your growth. Here's how we support your career development.\n\nOnboarding Program: Your first 30 days include structured training, mentor sessions, and regular check-ins with HR.\n\nPerformance Reviews: We conduct quarterly check-ins and annual comprehensive reviews. This is your opportunity to discuss achievements, challenges, and career goals.\n\nInternal Mobility: We encourage applying for internal positions. Many of our leaders started in different roles and grew within the company.\n\nMentorship: You'll be paired with a mentor who will guide you through your first 6 months.\n\nTraining Programs: We offer technical training, soft skills workshops, and leadership development programs throughout the year.\n\nWhat questions do you have about growth opportunities here?"
+        },
+        {
+          "section_order": 8,
+          "title": "Resources & Support",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Finally, let me tell you about the resources available to you.\n\nHR Support: Our HR team is available Monday to Friday, 9 AM to 5 PM. Email us at hr@techcorp.com or visit us on the 3rd floor.\n\nIT Helpdesk: For technical issues, contact helpdesk@techcorp.com or call extension 1234. Response time is usually within 2 hours.\n\nEmployee Assistance Program: Confidential counseling and support services are available 24/7 through our EAP provider.\n\nInternal Wiki: Our company wiki has answers to most questions about processes, policies, and procedures. Bookmark it!\n\nSlack Channels: Join the #new-employees channel to connect with other recent hires and ask questions.\n\nRemember, there are no silly questions here. We want you to succeed, and we're all here to help.\n\nDo you have any final questions before we wrap up?"
+        }
+      ]
+    },
+    {
+      "name": "Engineering Team Onboarding",
+      "description": "Technical orientation for engineering team members including dev environment setup and coding standards",
+      "department": "Engineering",
+      "role_type": "Full-time",
+      "is_default": false,
+      "is_active": true,
+      "sections": [
+        {
+          "section_order": 1,
+          "title": "Welcome to Engineering",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Welcome to the Engineering team! I'm Pari, and I'll be guiding you through your technical onboarding.\n\nOur engineering team is the backbone of TechCorp. We build products that serve millions of users worldwide. You're joining a team of talented developers, architects, and engineers who are passionate about clean code and innovative solutions.\n\nWe follow agile methodologies with two-week sprints. You'll participate in daily standups, sprint planning, and retrospectives.\n\nOur tech stack includes React, Node.js, Python, and we're hosted on AWS. Don't worry if you're not familiar with everything - you'll learn as you go.\n\nReady to dive into the technical details?"
+        },
+        {
+          "section_order": 2,
+          "title": "Development Environment Setup",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Let's talk about setting up your development environment.\n\nYour laptop comes pre-installed with VS Code, but feel free to use your preferred IDE. We support JetBrains products too.\n\nVersion Control: We use Git with GitHub Enterprise. You'll receive access to our repositories on day one. Always create feature branches and submit pull requests for code reviews.\n\nLocal Development: We use Docker for local development to ensure consistency across environments. Our setup script will configure everything for you.\n\nAPI Documentation: All our APIs are documented in Swagger. Bookmark the internal API portal.\n\nDatabase Access: You'll get read access to staging databases. Production access requires approval and is logged for security.\n\nAny questions about the dev setup?"
+        },
+        {
+          "section_order": 3,
+          "title": "Coding Standards & Best Practices",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Code quality is paramount here. Let me explain our standards.\n\nCode Style: We use ESLint and Prettier for JavaScript, and Black for Python. Pre-commit hooks ensure code is formatted before commits.\n\nCode Reviews: Every pull request requires at least two approvals. Be thorough but respectful in reviews. We review code, not people.\n\nTesting: We maintain 80% code coverage minimum. Write unit tests for all new features. Integration tests are required for API changes.\n\nDocumentation: Comment complex logic, update README files, and keep our technical wiki current.\n\nTechnical Debt: We allocate 20% of each sprint to address technical debt. Don't hesitate to flag issues you notice.\n\nQuestions about our coding practices?"
+        },
+        {
+          "section_order": 4,
+          "title": "Deployment & CI/CD",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Understanding our deployment process is crucial.\n\nCI/CD Pipeline: We use GitHub Actions for continuous integration. Every push triggers automated tests, linting, and security scans.\n\nEnvironments: We have four environments - local, development, staging, and production. Code flows through each sequentially.\n\nDeployments: Staging deployments happen automatically when PRs merge to main. Production deployments require manual approval and happen twice weekly.\n\nRollbacks: If something goes wrong, we can rollback within minutes. Always monitor your deployments and be ready to respond.\n\nFeature Flags: We use LaunchDarkly for feature flags. New features are released behind flags for gradual rollouts.\n\nAny deployment questions?"
+        },
+        {
+          "section_order": 5,
+          "title": "Engineering Resources",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Here are your go-to resources as an engineer.\n\nEngineering Wiki: Technical documentation, architecture diagrams, and runbooks are all on Confluence.\n\nSlack Channels: Join #engineering, #code-review, #incidents, and your team's specific channel.\n\nOn-Call Rotation: After your first month, you'll join the on-call rotation. PagerDuty handles alerts. Don't worry - senior engineers are always backup.\n\nTech Talks: We host weekly tech talks on Thursdays. Feel free to present topics you're passionate about.\n\nLearning Resources: We have licenses for Pluralsight, O'Reilly, and Udemy. Use them!\n\nYour engineering buddy will help you navigate the first few weeks. Reach out anytime.\n\nAny final questions about engineering at TechCorp?"
+        }
+      ]
+    },
+    {
+      "name": "Sales Team Onboarding",
+      "description": "Sales-focused orientation covering CRM tools, sales processes, and client communication",
+      "department": "Sales",
+      "role_type": "Full-time",
+      "is_default": false,
+      "is_active": true,
+      "sections": [
+        {
+          "section_order": 1,
+          "title": "Welcome to Sales",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Welcome to the Sales team at TechCorp! I'm Pari, your orientation guide.\n\nOur sales team is the driving force behind our company's growth. We don't just sell products - we build relationships and solve problems for our clients.\n\nWe serve businesses across multiple industries including healthcare, finance, retail, and technology. Our solutions help companies streamline operations and boost productivity.\n\nYou'll be working with a supportive team that celebrates wins together. Our top performers are recognized monthly, and we have exciting incentive programs.\n\nLet's get you ready to succeed! Any initial questions?"
+        },
+        {
+          "section_order": 2,
+          "title": "Our Products & Services",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Let me introduce you to what we sell.\n\nCore Products: We offer three main product tiers - Starter, Professional, and Enterprise. Each tier has different features and pricing.\n\nKey Features: Our platform provides automation, analytics, integrations, and 24/7 support. Know these inside out - clients will ask detailed questions.\n\nCompetitive Advantage: We're known for ease of use, superior customer support, and flexible pricing. Use these in your pitches.\n\nProduct Training: You'll complete detailed product training in your first week. Shadow experienced reps to see how they demo.\n\nCase Studies: We have success stories from major clients. These are powerful tools in your conversations.\n\nQuestions about our products?"
+        },
+        {
+          "section_order": 3,
+          "title": "Sales Process & CRM",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Our sales process is structured but flexible. Here's how it works.\n\nCRM: We use Salesforce for everything. Log all calls, meetings, and emails. Accurate data helps everyone.\n\nSales Stages: Lead, Qualified, Demo Scheduled, Proposal Sent, Negotiation, Closed Won or Lost. Move deals through stages promptly.\n\nQuotas: Monthly quotas are set based on your role and territory. Your manager will discuss your specific targets.\n\nReporting: Submit weekly pipeline reports every Friday. We review team performance in Monday meetings.\n\nHandoff Process: Once a deal closes, you'll hand off to Customer Success for onboarding. Smooth handoffs mean happy customers.\n\nAny questions about our sales process?"
+        },
+        {
+          "section_order": 4,
+          "title": "Commission & Incentives",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "Let's talk about how you get paid for your success.\n\nBase Salary: You receive a competitive base salary paid monthly.\n\nCommission Structure: Earn commission on every deal you close. Rates vary by deal size - larger deals mean higher percentages.\n\nAccelerators: Exceed quota and your commission rate increases. Top performers can earn 2x or even 3x rates.\n\nSPIFs: We run special incentives throughout the year - trips, bonuses, and prizes for specific achievements.\n\nCommission Payments: Commissions are paid monthly, 30 days after deal closure and payment receipt.\n\nPresident's Club: Top 10% of performers each year earn an all-expenses-paid trip. It's the ultimate recognition.\n\nMotivated yet? Any questions?"
+        },
+        {
+          "section_order": 5,
+          "title": "Sales Resources & Support",
+          "media_type": "image",
+          "media_url": null,
+          "spoken_text": "You're not alone in this. Here are your resources.\n\nSales Enablement: Our team provides pitch decks, battle cards, objection handling guides, and email templates.\n\nSlack Channels: Join #sales-team, #wins (celebrate your closes!), and #competitive-intel for market updates.\n\nSales Meetings: Weekly team meetings on Mondays, one-on-ones with your manager weekly, and quarterly business reviews.\n\nMentor Program: You'll be paired with a senior rep who'll guide you through your first 90 days.\n\nContinuous Learning: Monthly sales training sessions cover advanced techniques and product updates.\n\nYour success is our success. We're all here to help you hit your numbers.\n\nReady to start selling?"
+        }
+      ]
+    }
+  ]
+}

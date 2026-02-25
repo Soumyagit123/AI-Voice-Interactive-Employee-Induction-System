@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.log
+
+# Production
+dist/
+build/
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.backend
+.env.frontend
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Audio files (temporary)
+backend/temp/*.mp3
+backend/temp/*.wav
+backend/output/*.mp3
+
+# Database
+*.db
+*.sqlite
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+.cache/
+.temp/
